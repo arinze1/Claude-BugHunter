@@ -58,7 +58,7 @@ All 85 skills + 16 commands load namespaced under `claude-bughunter:` and update
 **Option B — copy install (no plugin system / pin to a clone):**
 
 ```bash
-git clone https://github.com/elementalsouls/Claude-BugHunter.git
+git clone https://github.com/arinze1/Claude-BugHunter
 cd Claude-BugHunter
 ```
 
