@@ -31,4 +31,4 @@ The bundle's `report-writing` and `bugcrowd-reporting` skills produce platform-r
 
 ## Responsible-use commitments by users of this bundle
 
-If you're unsure whether a target is in-scope: you should first consider on what benefits it can do for you in your assement, and how it can help you in the scope.
+If you're unsure whether a target is in-scope: you should first consider on what benefits it can do for you in your assement, and how it can help you and the user in the scope.
